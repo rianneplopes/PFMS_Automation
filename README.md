@@ -1,18 +1,14 @@
 # Financial Data Management System
-
 A personal financial data management system integrating Todoist, Obsidian, JavaScript and Python.
 
 
 
 ## Status
-
-
-
 Under development.
 
 
 
-
+```
 finances/
 ├── data/
 │   ├── logs/
@@ -28,4 +24,4 @@ finances/
 │   └── .gitkeep
 ├── .gitignore
 └── README.md
-
+```
